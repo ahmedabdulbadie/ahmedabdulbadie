@@ -6,10 +6,10 @@
 
 <div align="center">
 
-```
+```text
 ╔══════════════════════════════════════════════════════════╗
 ║   Turning ideas into scalable, beautiful applications    ║
-║          Clean Code · Bold Design · Real Impact          ║
+║         Clean Code · Bold Design · Real Impact           ║
 ╚══════════════════════════════════════════════════════════╝
 ```
 
