@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Ahmed%20Abdulbadie&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Creative%20Director%20%C2%B7%203D%20Worlds&descSize=20&descAlignY=60&descColor=a78bfa&animation=fadeIn" width="100%"/>
+<img width="100%" alt="Ahmed Abdulbadie · Creative Director · 3D Worlds" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner.svg"/>
 
 **Creative director from Egypt, designing and building 3D worlds with Unity and Blender.**
 
