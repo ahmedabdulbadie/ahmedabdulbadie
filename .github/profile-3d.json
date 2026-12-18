@@ -1,0 +1,24 @@
+[
+  {
+    "type": "normal",
+    "fileName": "city-dark.svg",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#c9d1d9",
+    "strongColor": "#a78bfa",
+    "weakColor": "#8b949e",
+    "radarColor": "#a78bfa",
+    "growingAnimation": true,
+    "contribColors": ["#161b22", "#3b2a6b", "#5b3fb0", "#7c3aed", "#a78bfa"]
+  },
+  {
+    "type": "normal",
+    "fileName": "city-light.svg",
+    "backgroundColor": "#ffffff",
+    "foregroundColor": "#24292f",
+    "strongColor": "#7c3aed",
+    "weakColor": "#57606a",
+    "radarColor": "#7c3aed",
+    "growingAnimation": true,
+    "contribColors": ["#ebedf0", "#ddd6fe", "#c4b5fd", "#8b5cf6", "#6d28d9"]
+  }
+]
