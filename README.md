@@ -72,7 +72,9 @@
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/stats.svg"/>
+<img height="180em" alt="GitHub stats" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/stats.svg"/>
+<img height="180em" alt="Top languages" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/top-langs.svg"/>
+
 <img height="170" alt="Contribution streak" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/streak.svg"/>
 
 </div>
