@@ -19,6 +19,45 @@
 
 ---
 
+### 💬 Words I Build By
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+> *"Talk is cheap. Show me the code."*
+>
+> **— Linus Torvalds**
+
+</td>
+<td width="50%" valign="top">
+
+> *"Make it work, make it right, make it fast."*
+>
+> **— Kent Beck**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+> *"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."*
+>
+> **— Martin Fowler**
+
+</td>
+<td width="50%" valign="top">
+
+> *"The Web does not just connect machines, it connects people."*
+>
+> **— Tim Berners-Lee**
+
+</td>
+</tr>
+</table>
+
+---
+
 ### 🛠️ Toolkit
 
 | | |
@@ -70,6 +109,9 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmedabdulbadie)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/ahmedabdulbadie)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/ahmedabdulbadie)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ahmedabdulbadie)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@ahmedabdulbadie)
 [![Portfolio](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://ahmedabdulbadie.dev)
 
 </div>
