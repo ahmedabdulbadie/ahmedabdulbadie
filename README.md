@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-light.svg"/>
-  <img width="100%" alt="Ahmed Abdulbadie · Creative Director · 3D Worlds" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-dark.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-hi-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-hi-light.svg"/>
+  <img width="100%" alt="Ahmed Abdulbadie · Creative Director · 3D Worlds" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-hi-dark.svg"/>
 </picture>
 
 <!-- What you are working on now: edit the text on the next line -->
@@ -165,7 +165,7 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-light.svg"/>
-  <img width="100%" alt="" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-dark.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-hi-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-hi-light.svg"/>
+  <img width="100%" alt="" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-hi-dark.svg"/>
 </picture>
