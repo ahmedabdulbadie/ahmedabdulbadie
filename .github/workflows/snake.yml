@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Update profile cards
 
 on:
   schedule:
@@ -15,6 +15,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stats and streak cards
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const build = require('./.github/scripts/stats.js');
+            await build({ github, core, login: context.repo.owner, outDir: 'dist' });
+
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
