@@ -40,6 +40,20 @@
 
 ---
 
+### 🐍 Contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
 <div dir="rtl" align="right">
 
 ### 🇪🇬 بالعربي
