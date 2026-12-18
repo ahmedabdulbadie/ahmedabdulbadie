@@ -72,8 +72,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedabdulbadie&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9"/>
-<img height="165" src="https://streak-stats.demolab.com?user=ahmedabdulbadie&theme=tokyonight&hide_border=true&background=0d1117&stroke=a78bfa&ring=a78bfa&fire=ff6b6b&currStreakLabel=a78bfa"/>
+<img height="170" alt="GitHub stats" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/stats.svg"/>
+<img height="170" alt="Contribution streak" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/streak.svg"/>
 
 </div>
 
