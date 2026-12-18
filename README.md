@@ -1,6 +1,13 @@
 <div align="center">
 
-<img width="100%" alt="Ahmed Abdulbadie · Creative Director · 3D Worlds" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-ripple.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-light.svg"/>
+  <img width="100%" alt="Ahmed Abdulbadie · Creative Director · 3D Worlds" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-dark.svg"/>
+</picture>
+
+<!-- What you are working on now: edit the text on the next line -->
+🔭 *Currently building a large 3D world in Unity and Blender*
 
 **Creative director from Egypt, designing and building 3D worlds with Unity and Blender.**
 
@@ -10,7 +17,11 @@
 
 ---
 
-<img width="100%" alt="About" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/about.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/about-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/about-light.svg"/>
+  <img width="100%" alt="About" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/about-dark.svg"/>
+</picture>
 
 - 🎬 Creative direction: world design, look and feel, quality.
 - 🌍 3D environments: terrain, landscapes and scenes in Blender and Unity.
@@ -19,7 +30,11 @@
 
 ---
 
-<img width="100%" alt="Words I Build By" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/words.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/words-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/words-light.svg"/>
+  <img width="100%" alt="Words I Build By" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/words-dark.svg"/>
+</picture>
 
 <table>
 <tr>
@@ -58,21 +73,37 @@
 
 ---
 
-<img width="100%" alt="Toolkit" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/toolkit.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/toolkit-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/toolkit-light.svg"/>
+  <img width="100%" alt="Toolkit" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/toolkit-dark.svg"/>
+</picture>
 
 <div align="center">
 
-<img width="600" alt="Toolkit: Unity, Blender, C#, .NET, HTML5, Android, PostgreSQL, MongoDB, MySQL, Redis, Firebase, Notion, Excel, Git, Claude" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/toolkit.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/toolkit-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/toolkit-light.svg"/>
+  <img width="600" alt="Toolkit: Unity, Blender, C#, .NET, HTML5, Android, PostgreSQL, MongoDB, MySQL, Redis, Firebase, Notion, Excel, Git, Claude" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/toolkit-dark.svg"/>
+</picture>
 
 </div>
 
 ---
 
-<img width="100%" alt="Activity" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/activity.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/activity-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/activity-light.svg"/>
+  <img width="100%" alt="Activity" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/activity-dark.svg"/>
+</picture>
 
 <div align="center">
 
-<img width="495" alt="Contribution streak" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/streak.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/streak-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/streak-light.svg"/>
+  <img width="495" alt="Contribution streak" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/streak-dark.svg"/>
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/city-dark.svg" />
@@ -84,7 +115,11 @@
 
 ---
 
-<img width="100%" alt="Contributions" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/contributions.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/contributions-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/contributions-light.svg"/>
+  <img width="100%" alt="Contributions" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/contributions-dark.svg"/>
+</picture>
 
 <div align="center">
 
@@ -100,7 +135,11 @@
 
 <div dir="rtl" align="right">
 
-<img width="100%" alt="بالعربي" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic-light.svg"/>
+  <img width="100%" alt="بالعربي" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic-dark.svg"/>
+</picture>
 
 مخرج إبداعي من مصر، بصمّم وببني عوالم ثلاثية الأبعاد باستخدام يونيتي وبلندر.
 
@@ -108,7 +147,11 @@
 
 ---
 
-<img width="100%" alt="Connect" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/connect.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/connect-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/connect-light.svg"/>
+  <img width="100%" alt="Connect" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/connect-dark.svg"/>
+</picture>
 
 <div align="center">
 
@@ -121,4 +164,8 @@
 
 </div>
 
-<img width="100%" alt="" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-ripple.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-light.svg"/>
+  <img width="100%" alt="" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-dark.svg"/>
+</picture>
