@@ -55,19 +55,51 @@ module.exports = async ({ github, core, login, outDir }) => {
   const updated = fmtDate(today);
   const font = `font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif"`;
 
-  // Streak card
-  const col = (x, value, label, sub, color) => `<text x="${x}" y="88" fill="${color}" font-size="30" font-weight="700" text-anchor="middle">${num(value)}</text>
-  <text x="${x}" y="118" fill="${C.text}" font-size="14" font-weight="600" text-anchor="middle">${esc(label)}</text>
-  <text x="${x}" y="140" fill="${C.muted}" font-size="11" text-anchor="middle">${esc(sub)}</text>`;
-  const range = (s, e) => (s ? (s === e ? fmtDate(s) : `${fmtDate(s)} – ${fmtDate(e)}`) : 'No streak yet');
-  const streakSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="230" viewBox="0 0 495 230" ${font}>
-  <rect x="0.5" y="0.5" width="494" height="229" rx="10" fill="${C.bg}" stroke="${C.line}"/>
-  <line x1="165" y1="40" x2="165" y2="170" stroke="${C.line}"/>
-  <line x1="330" y1="40" x2="330" y2="170" stroke="${C.line}"/>
-  ${col(82, total, 'Total Contributions', first ? `${fmtDate(first[0])} – Present` : '', C.accent)}
-  ${col(247, cur.len, 'Current Streak', range(cur.start, cur.end), C.fire)}
-  ${col(412, longest.len, 'Longest Streak', range(longest.start, longest.end), C.accent)}
-  <text x="471" y="218" fill="${C.muted}" font-size="10" text-anchor="end">Updated ${updated}</text>
+  // Streak card: total on the left, current streak in a ring in the middle, longest on the right.
+  const short = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+  const range = (s, e) => (!s ? 'No streak yet' : s === e ? fmtDate(s)
+    : s.slice(0, 4) === e.slice(0, 4) ? `${short(s)} – ${fmtDate(e)}` : `${fmtDate(s)} – ${fmtDate(e)}`);
+  const W = 495, H = 205, cx = 247.5, cy = 78, r = 40;
+  const circ = (2 * Math.PI * r).toFixed(1);
+  const side = (x, value, label, sub, cls) => `<g class="fade ${cls}">
+    <text x="${x}" y="84" class="big" text-anchor="middle">${num(value)}</text>
+    <text x="${x}" y="118" class="label" text-anchor="middle">${esc(label)}</text>
+    <text x="${x}" y="140" class="sub" text-anchor="middle">${esc(sub)}</text>
+  </g>`;
+  const streakSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" ${font}>
+  <style>
+    .big{fill:${C.text};font-size:28px;font-weight:700}
+    .label{fill:${C.title};font-size:14px;font-weight:600}
+    .sub{fill:${C.muted};font-size:12px}
+    .cur{fill:${C.fire};font-size:15px;font-weight:700}
+    .fade{opacity:0;animation:fade .6s ease-in forwards}
+    .d1{animation-delay:.2s}.d2{animation-delay:.5s}.d3{animation-delay:.8s}
+    .ring{stroke-dasharray:${circ};stroke-dashoffset:${circ};animation:draw 1.2s ease-out .3s forwards}
+    @keyframes fade{to{opacity:1}}
+    @keyframes draw{to{stroke-dashoffset:0}}
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="${C.title}"/>
+    </linearGradient>
+  </defs>
+  <rect width="${W}" height="${H}" rx="12" fill="${C.bg}"/>
+  <line x1="165" y1="38" x2="165" y2="150" stroke="${C.line}"/>
+  <line x1="330" y1="38" x2="330" y2="150" stroke="${C.line}"/>
+  ${side(82.5, total, 'Total Contributions', first ? `${fmtDate(first[0])} – Present` : '', 'd1')}
+  <g>
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${C.line}" stroke-width="5"/>
+    <circle class="ring" cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" transform="rotate(-90 ${cx} ${cy})"/>
+    <rect x="${cx - 16}" y="${cy - r - 18}" width="32" height="32" fill="${C.bg}"/>
+    <path transform="translate(${cx - 15.6} ${cy - r - 22}) scale(1.3)" fill="${C.fire}" d="M12 1c1.2 3.6-1.2 6-2.4 7.8C8.2 10.6 7.6 12.4 7.6 14.2a4.4 4.4 0 0 0 8.8 0c0-1.4-.6-2.8-1.4-3.8.1 1.4-.5 2.6-1.6 3.2.4-3-.9-6.2-1.4-12.6z"/>
+    <g class="fade d2">
+      <text x="${cx}" y="${cy + 10}" class="big" text-anchor="middle">${num(cur.len)}</text>
+      <text x="${cx}" y="${cy + r + 30}" class="cur" text-anchor="middle">Current Streak</text>
+      <text x="${cx}" y="${cy + r + 50}" class="sub" text-anchor="middle">${esc(range(cur.start, cur.end))}</text>
+    </g>
+  </g>
+  ${side(412.5, longest.len, 'Longest Streak', range(longest.start, longest.end), 'd3')}
+  <text x="${W - 14}" y="${H - 10}" fill="${C.muted}" font-size="9" text-anchor="end" opacity=".7">Updated ${updated}</text>
 </svg>
 `;
 

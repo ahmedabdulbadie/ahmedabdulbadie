@@ -72,9 +72,7 @@
 
 <div align="center">
 
-<img height="180em" alt="GitHub stats" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/stats.svg"/>
-
-<img height="170" alt="Contribution streak" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/streak.svg"/>
+<img width="495" alt="Contribution streak" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/streak.svg"/>
 
 </div>
 
