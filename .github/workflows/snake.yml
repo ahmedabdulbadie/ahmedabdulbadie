@@ -17,12 +17,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate stats and streak cards
+      - name: Generate streak card
         uses: actions/github-script@v7
         with:
           script: |
             const build = require('./.github/scripts/stats.js');
             await build({ github, core, login: context.repo.owner, outDir: 'dist' });
+
+      - name: Generate stats card (github-readme-stats)
+        uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card (github-readme-stats)
+        uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate snake SVGs
         uses: Platane/snk@v3

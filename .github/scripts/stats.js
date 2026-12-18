@@ -1,4 +1,4 @@
-// Builds two SVG cards (stats + streak) from GitHub's GraphQL API.
+// Builds the streak SVG card from GitHub's GraphQL API.
 // Runs inside actions/github-script with the default GITHUB_TOKEN.
 const fs = require('fs');
 const path = require('path');
@@ -55,25 +55,6 @@ module.exports = async ({ github, core, login, outDir }) => {
   const updated = fmtDate(today);
   const font = `font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif"`;
 
-  // Stats card
-  const rows = [
-    ['Contributions (last year)', cc.contributionCalendar.totalContributions],
-    ['Commits (last year)', cc.totalCommitContributions],
-    ['Pull requests (last year)', cc.totalPullRequestContributions],
-    ['Issues (last year)', cc.totalIssueContributions],
-    ['Public repositories', u.repositories.totalCount],
-    ['Stars earned', stars],
-    ['Followers', u.followers.totalCount],
-  ];
-  const statsSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="420" height="230" viewBox="0 0 420 230" ${font}>
-  <rect x="0.5" y="0.5" width="419" height="229" rx="10" fill="${C.bg}" stroke="${C.line}"/>
-  <text x="24" y="38" fill="${C.title}" font-size="18" font-weight="600">${esc(u.name || u.login)}'s GitHub Stats</text>
-  ${rows.map(([k, v], n) => `<text x="24" y="${70 + n * 21}" fill="${C.text}" font-size="14">${esc(k)}</text>
-  <text x="396" y="${70 + n * 21}" fill="${C.accent}" font-size="14" font-weight="700" text-anchor="end">${num(v)}</text>`).join('\n  ')}
-  <text x="396" y="218" fill="${C.muted}" font-size="10" text-anchor="end">Updated ${updated}</text>
-</svg>
-`;
-
   // Streak card
   const col = (x, value, label, sub, color) => `<text x="${x}" y="88" fill="${color}" font-size="30" font-weight="700" text-anchor="middle">${num(value)}</text>
   <text x="${x}" y="118" fill="${C.text}" font-size="14" font-weight="600" text-anchor="middle">${esc(label)}</text>
@@ -91,7 +72,6 @@ module.exports = async ({ github, core, login, outDir }) => {
 `;
 
   fs.mkdirSync(outDir, { recursive: true });
-  fs.writeFileSync(path.join(outDir, 'stats.svg'), statsSvg);
   fs.writeFileSync(path.join(outDir, 'streak.svg'), streakSvg);
   core.info(`total=${total} lastYear=${cc.contributionCalendar.totalContributions} current=${cur.len} longest=${longest.len} private=${cc.restrictedContributionsCount}`);
 };
