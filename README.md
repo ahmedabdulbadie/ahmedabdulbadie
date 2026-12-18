@@ -4,8 +4,6 @@
 
 **Creative director from Egypt, designing and building 3D worlds with Unity and Blender.**
 
-<img alt="3D Worlds · Unity · Blender" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/typing.svg"/>
-
 <img height="28" alt="" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/visitors-eye.svg"/>&nbsp;<img height="28" alt="Visitors" src="https://komarev.com/ghpvc/?username=ahmedabdulbadie&color=7c3aed&style=for-the-badge&label=VISITORS"/>
 
 </div>
@@ -64,7 +62,7 @@
 
 <div align="center">
 
-<img width="100%" alt="Toolkit: Unity, Blender, C#, .NET, HTML5, Android, PostgreSQL, MongoDB, MySQL, Redis, Firebase, Notion, Excel, Git, Claude" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/toolkit.svg"/>
+<img width="600" alt="Toolkit: Unity, Blender, C#, .NET, HTML5, Android, PostgreSQL, MongoDB, MySQL, Redis, Firebase, Notion, Excel, Git, Claude" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/toolkit.svg"/>
 
 </div>
 
