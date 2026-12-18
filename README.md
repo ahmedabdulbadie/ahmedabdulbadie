@@ -4,7 +4,7 @@
 
 **Creative director from Egypt, designing and building 3D worlds with Unity and Blender.**
 
-![Visitors](https://komarev.com/ghpvc/?username=ahmedabdulbadie&color=7c3aed&style=flat-square&label=Visitors)
+<img height="28" alt="" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/visitors-eye.svg"/>&nbsp;<img height="28" alt="Visitors" src="https://komarev.com/ghpvc/?username=ahmedabdulbadie&color=7c3aed&style=for-the-badge&label=VISITORS"/>
 
 </div>
 

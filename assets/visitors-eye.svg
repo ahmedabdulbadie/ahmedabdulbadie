@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <style>
+    .glow{transform-origin:14px 14px;animation:pulse 2.4s ease-in-out infinite}
+    .lid{transform-origin:14px 14px;animation:blink 4s ease-in-out infinite}
+    .iris{transform-origin:14px 14px;animation:look 4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.35;transform:scale(.9)}50%{opacity:.9;transform:scale(1.05)}}
+    @keyframes blink{0%,44%,52%,100%{transform:scaleY(1)}48%{transform:scaleY(.08)}}
+    @keyframes look{0%,20%{transform:translateX(0)}30%,40%{transform:translateX(-1.6px)}60%,70%{transform:translateX(1.6px)}80%,100%{transform:translateX(0)}}
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="h" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".55"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle class="glow" cx="14" cy="14" r="14" fill="url(#h)"/>
+  <g class="lid">
+    <path d="M3 14 Q14 3.5 25 14 Q14 24.5 3 14 Z" fill="#0d1117" stroke="url(#g)" stroke-width="1.8" stroke-linejoin="round"/>
+    <g class="iris">
+      <circle cx="14" cy="14" r="4.6" fill="url(#g)"/>
+      <circle cx="14" cy="14" r="2" fill="#0d1117"/>
+      <circle cx="15.4" cy="12.6" r="1" fill="#ffffff" opacity=".9"/>
+    </g>
+  </g>
+</svg>
