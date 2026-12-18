@@ -72,6 +72,12 @@
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/city-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/city-light.svg" />
+  <img alt="3D contribution city" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/city-dark.svg" />
+</picture>
+
 <img width="495" alt="Contribution streak" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/output/streak.svg"/>
 
 </div>

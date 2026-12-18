@@ -24,6 +24,18 @@ jobs:
             const build = require('./.github/scripts/stats.js');
             await build({ github, core, login: context.repo.owner, outDir: 'dist' });
 
+      - name: Generate 3D contribution city
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d.json
+
+      - name: Collect 3D city SVGs
+        run: |
+          mkdir -p dist
+          cp profile-3d-contrib/city-dark.svg profile-3d-contrib/city-light.svg dist/
+
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
