@@ -3,7 +3,10 @@
 const fs = require('fs');
 const path = require('path');
 
-const C = { bg: '#0d1117', title: '#a78bfa', text: '#c9d1d9', muted: '#8b949e', accent: '#a78bfa', fire: '#ff6b6b', line: '#30363d' };
+const THEMES = {
+  dark: { bg: '#0d1117', edge: '#0d1117', title: '#a78bfa', text: '#c9d1d9', muted: '#8b949e', accent: '#a78bfa', fire: '#ff6b6b', line: '#30363d' },
+  light: { bg: '#ffffff', edge: '#d0d7de', title: '#7c3aed', text: '#24292f', muted: '#57606a', accent: '#7c3aed', fire: '#e5534b', line: '#d0d7de' },
+};
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const num = (n) => Number(n).toLocaleString('en-US');
 const fmtDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
@@ -66,7 +69,7 @@ module.exports = async ({ github, core, login, outDir }) => {
     <text x="${x}" y="118" class="label" text-anchor="middle">${esc(label)}</text>
     <text x="${x}" y="140" class="sub" text-anchor="middle">${esc(sub)}</text>
   </g>`;
-  const streakSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" ${font}>
+  const card = (C) => `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" ${font}>
   <style>
     .big{fill:${C.text};font-size:28px;font-weight:700}
     .label{fill:${C.title};font-size:14px;font-weight:600}
@@ -83,7 +86,7 @@ module.exports = async ({ github, core, login, outDir }) => {
       <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="${C.title}"/>
     </linearGradient>
   </defs>
-  <rect width="${W}" height="${H}" rx="12" fill="${C.bg}"/>
+  <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="12" fill="${C.bg}" stroke="${C.edge}"/>
   <line x1="165" y1="38" x2="165" y2="150" stroke="${C.line}"/>
   <line x1="330" y1="38" x2="330" y2="150" stroke="${C.line}"/>
   ${side(82.5, total, 'Total Contributions', first ? `${fmtDate(first[0])} – Present` : '', 'd1')}
@@ -104,6 +107,8 @@ module.exports = async ({ github, core, login, outDir }) => {
 `;
 
   fs.mkdirSync(outDir, { recursive: true });
-  fs.writeFileSync(path.join(outDir, 'streak.svg'), streakSvg);
+  for (const [name, C] of Object.entries(THEMES)) {
+    fs.writeFileSync(path.join(outDir, `streak-${name}.svg`), card(C));
+  }
   core.info(`total=${total} lastYear=${cc.contributionCalendar.totalContributions} current=${cur.len} longest=${longest.len} private=${cc.restrictedContributionsCount}`);
 };
