@@ -4,13 +4,15 @@
 
 **Creative director from Egypt, designing and building 3D worlds with Unity and Blender.**
 
+<img alt="3D Worlds · Unity · Blender" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/typing.svg"/>
+
 <img height="28" alt="" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/visitors-eye.svg"/>&nbsp;<img height="28" alt="Visitors" src="https://komarev.com/ghpvc/?username=ahmedabdulbadie&color=7c3aed&style=for-the-badge&label=VISITORS"/>
 
 </div>
 
 ---
 
-### 👋 About
+<img width="100%" alt="About" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/about.svg"/>
 
 - 🎬 Creative direction: world design, look and feel, quality.
 - 🌍 3D environments: terrain, landscapes and scenes in Blender and Unity.
@@ -19,7 +21,7 @@
 
 ---
 
-### 💬 Words I Build By
+<img width="100%" alt="Words I Build By" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/words.svg"/>
 
 <table>
 <tr>
@@ -58,7 +60,7 @@
 
 ---
 
-### 🛠️ Toolkit
+<img width="100%" alt="Toolkit" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/toolkit.svg"/>
 
 | | |
 |---|---|
@@ -68,7 +70,7 @@
 
 ---
 
-### 📊 Activity
+<img width="100%" alt="Activity" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/activity.svg"/>
 
 <div align="center">
 
@@ -84,7 +86,7 @@
 
 ---
 
-### 🐍 Contributions
+<img width="100%" alt="Contributions" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/contributions.svg"/>
 
 <div align="center">
 
@@ -100,7 +102,7 @@
 
 <div dir="rtl" align="right">
 
-### 🇪🇬 بالعربي
+<img width="100%" alt="بالعربي" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic.svg"/>
 
 مخرج إبداعي من مصر، بصمّم وببني عوالم ثلاثية الأبعاد باستخدام يونيتي وبلندر.
 
@@ -108,16 +110,16 @@
 
 ---
 
-### 🤝 Connect
+<img width="100%" alt="Connect" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/connect.svg"/>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmedabdulbadie)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/ahmedabdulbadie)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/ahmedabdulbadie)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ahmedabdulbadie)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@ahmedabdulbadie)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://ahmedabdulbadie.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2e1065?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/ahmedabdulbadie)
+[![X](https://img.shields.io/badge/X-2e1065?style=for-the-badge&logo=x&logoColor=FFFFFF)](https://twitter.com/ahmedabdulbadie)
+[![Facebook](https://img.shields.io/badge/Facebook-2e1065?style=for-the-badge&logo=facebook&logoColor=1877F2)](https://facebook.com/ahmedabdulbadie)
+[![Instagram](https://img.shields.io/badge/Instagram-2e1065?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/ahmedabdulbadie)
+[![YouTube](https://img.shields.io/badge/YouTube-2e1065?style=for-the-badge&logo=youtube&logoColor=FF0000)](https://youtube.com/@ahmedabdulbadie)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2e1065?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://ahmedabdulbadie.dev)
 
 </div>
 
