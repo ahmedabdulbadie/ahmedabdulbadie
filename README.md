@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Ahmed Abdulbadie · Creative Director · 3D Worlds" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner.svg"/>
+<img width="100%" alt="Ahmed Abdulbadie · Creative Director · 3D Worlds" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-wave.svg"/>
 
 **Creative director from Egypt, designing and building 3D worlds with Unity and Blender.**
 
