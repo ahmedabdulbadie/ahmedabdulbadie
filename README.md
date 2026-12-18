@@ -26,7 +26,7 @@
 - 🎬 Creative direction: world design, look and feel, quality.
 - 🌍 3D environments: terrain, landscapes and scenes in Blender and Unity.
 - 🤖 AI-assisted building: I work hand in hand with AI tools to move from idea to working build fast.
-- 📍 Based in Egypt 🇪🇬
+- 📍 Based in Egypt <img height="14" alt="Egypt" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/flag-eg.svg"/>
 
 ---
 
@@ -136,9 +136,9 @@
 <div dir="rtl" align="right">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic-light.svg"/>
-  <img width="100%" alt="بالعربي" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic-dark.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic-dark-v2.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic-light-v2.svg"/>
+  <img width="100%" alt="بالعربي" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/headers/arabic-dark-v2.svg"/>
 </picture>
 
 مخرج إبداعي من مصر، بصمّم وببني عوالم ثلاثية الأبعاد باستخدام يونيتي وبلندر.
