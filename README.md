@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Ahmed Abdulbadie · Creative Director · 3D Worlds" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-typed.svg"/>
+<img width="100%" alt="Ahmed Abdulbadie · Creative Director · 3D Worlds" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/banner-ripple.svg"/>
 
 **Creative director from Egypt, designing and building 3D worlds with Unity and Blender.**
 
@@ -121,4 +121,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer" width="100%"/>
+<img width="100%" alt="" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/footer-ripple.svg"/>
