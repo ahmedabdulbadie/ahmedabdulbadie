@@ -11,7 +11,7 @@
 
 **Creative director from Egypt, designing and building 3D worlds with Unity and Blender.**
 
-<img height="28" alt="" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/visitors-eye.svg"/>&nbsp;<img height="28" alt="Visitors" src="https://komarev.com/ghpvc/?username=ahmedabdulbadie&color=7c3aed&style=for-the-badge&label=VISITORS"/>
+<picture><img height="28" alt="" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/visitors-eye.svg"/></picture>&nbsp;<picture><img height="28" alt="Visitors" src="https://komarev.com/ghpvc/?username=ahmedabdulbadie&color=7c3aed&style=for-the-badge&label=VISITORS"/></picture>
 
 </div>
 
@@ -26,7 +26,7 @@
 - 🎬 Creative direction: world design, look and feel, quality.
 - 🌍 3D environments: terrain, landscapes and scenes in Blender and Unity.
 - 🤖 AI-assisted building: I work hand in hand with AI tools to move from idea to working build fast.
-- 📍 Based in Egypt <img height="14" alt="Egypt" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/flag-eg.svg"/>
+- 📍 Based in Egypt <picture><img height="14" alt="Egypt" src="https://raw.githubusercontent.com/ahmedabdulbadie/ahmedabdulbadie/main/assets/flag-eg.svg"/></picture>
 
 ---
 
